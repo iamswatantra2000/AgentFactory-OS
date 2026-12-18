@@ -17,7 +17,7 @@
     "@agentfactory/observability": "workspace:*",
     "@prisma/client": "7.10.1",
     "express": "5.3.0",
-    "helmet": "8.3.0",
+    "helmet": "9.0.0",
     "pino-http": "11.0.0",
     "zod": "4.6.7"
   },
